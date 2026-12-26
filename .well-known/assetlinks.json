@@ -1,0 +1,12 @@
+[
+ {
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+   "namespace": "android_app",
+   "package_name": "com.duaa.lilmayyit",
+   "sha256_cert_fingerprints": [
+    "D8:AA:87:BA:A7:86:85:FC:D3:CF:1D:D6:5C:E1:A7:0A:1A:56:13:08:A2:A5:4D:3E:54:D1:93:D8:99:E8:67:EE"
+   ]
+  }
+ }
+]
